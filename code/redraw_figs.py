@@ -10,13 +10,16 @@ XLAB=r"Fisher log-determinant complexity $d_{\mathrm{eff}}=\log\det(I+\gamma\hat
 R=[json.loads(l) for l in open("mc_sweep.jsonl")]
 Ns=sorted(set(r["N"] for r in R))
 plt.figure(figsize=(4.4,3.2))
+assert R and Ns, "mc_sweep.jsonl is empty"
+DODGE={"none":10**-0.03,"linear":1.0,"full":10**0.03}  # multiplicative x-offset on the log axis
 for k in ["none","linear","full"]:
     g=[st.mean([r["st_gap"] for r in R if r["kind"]==k and r["N"]==N]) for N in Ns]
     e=[st.pstdev([r["st_gap"] for r in R if r["kind"]==k and r["N"]==N])/max(1,len([r for r in R if r["kind"]==k and r["N"]==N]))**.5 for N in Ns]
     b=[st.mean([r["bound"] for r in R if r["kind"]==k and r["N"]==N]) for N in Ns]
-    plt.errorbar(Ns,g,yerr=e,marker="o",capsize=3,color=COL[k],label=k)
+    plt.errorbar([N*DODGE[k] for N in Ns],g,yerr=e,marker="o",capsize=3,color=COL[k],label=k)
     plt.plot(Ns,b,ls="--",color=COL[k],alpha=.75)
 plt.xscale("log"); plt.xlabel(r"training set size $N$")
+plt.xticks(Ns,[str(N) for N in Ns]); plt.minorticks_off()
 plt.ylabel(r"$\pi_Q$ generalization gap")
 h=[plt.Line2D([],[],color="k",ls="-",marker="o"),plt.Line2D([],[],color="k",ls="--")]
 l1=plt.legend(h,[r"empirical gap of $\pi_Q$",r"PAC-Bayes bound for $\pi_Q$"],loc="upper right",fontsize=7,frameon=False)
