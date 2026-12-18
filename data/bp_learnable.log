@@ -1,0 +1,17 @@
+### (A) BP erosion: n=6, full ansatz, RANDOM params, d_eff & grad-var vs depth
+  L=1: d_eff=  3.0±0.0  grad-var=4.95e-01  (nominal d=12)
+  L=2: d_eff=  4.3±0.2  grad-var=2.26e-01  (nominal d=24)
+  L=3: d_eff=  6.7±0.5  grad-var=1.08e-01  (nominal d=36)
+  L=4: d_eff=  8.7±0.6  grad-var=5.75e-02  (nominal d=48)
+  L=6: d_eff= 13.2±0.6  grad-var=2.79e-02  (nominal d=72)
+  L=8: d_eff= 18.7±0.6  grad-var=1.75e-02  (nominal d=96)
+
+### (B) LEARNABLE regime: n=6 depth=2 Ntr=48, easy target (should be >>chance)
+  none  : test=0.768±0.016  gap=+0.042±0.019  d_eff=4.2
+  linear: test=0.772±0.012  gap=+0.043±0.020  d_eff=7.8
+  full  : test=0.721±0.015  gap=+0.165±0.010  d_eff=21.7
+  full-none gap gap = +0.123 (+5.8 SE); all test-acc >> 0.5 => learnable, ordering holds=True
+
+JSON_A [{"depth": 1, "deff": 3.0411266339277425, "deff_se": 0.040410770873386265, "gvar": 0.49521164639277737, "d": 12}, {"depth": 2, "deff": 4.282198397340502, "deff_se": 0.18278882914335262, "gvar": 0.22606742045305264, "d": 24}, {"depth": 3, "deff": 6.657155103820176, "deff_se": 0.48344553635885945, "gvar": 0.10831859614646554, "d": 36}, {"depth": 4, "deff": 8.676598356702394, "deff_se": 0.6009772095609616, "gvar": 0.057508569777883246, "d": 48}, {"depth": 6, "deff": 13.245785678824722, "deff_se": 0.6180495879788036, "gvar": 0.027904823792596862, "d": 72}, {"depth": 8, "deff": 18.665034981160222, "deff_se": 0.6362925886552147, "gvar": 0.01753600374079761, "d": 96}]
+JSON_B {"none": {"train": 0.8098958333333333, "test": 0.7678125, "gap": 0.04208333333333332, "deff": 4.197469485384277, "train_se": 0.025365572576534063, "test_se": 0.016156204666280687, "gap_se": 0.018860783829593795}, "linear": {"train": 0.8151041666666666, "test": 0.7718750000000001, "gap": 0.043229166666666693, "deff": 7.777928598964598, "train_se": 0.023707215437543127, "test_se": 0.011698941592084297, "gap_se": 0.020097115289731248}, "full": {"train": 0.8854166666666666, "test": 0.7206250000000001, "gap": 0.16479166666666667, "deff": 21.65715873573253, "train_se": 0.014731391274719728, "test_se": 0.015224556130639735, "gap_se": 0.009778082332299225}}
+BP_LEARNABLE_DONE

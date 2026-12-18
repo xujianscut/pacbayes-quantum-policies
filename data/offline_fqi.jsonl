@@ -1,0 +1,8 @@
+{"kind": "none", "seed": 0, "train_msbe": 0.041, "test_msbe": 15.831, "gap": 15.79}
+{"kind": "none", "seed": 1, "train_msbe": 0.132, "test_msbe": 21.695, "gap": 21.563}
+{"kind": "none", "seed": 2, "train_msbe": 0.061, "test_msbe": 18.063, "gap": 18.002}
+{"kind": "none", "seed": 3, "train_msbe": 0.069, "test_msbe": 16.742, "gap": 16.673}
+{"kind": "full", "seed": 0, "train_msbe": 0.036, "test_msbe": 20.472, "gap": 20.436}
+{"kind": "full", "seed": 1, "train_msbe": 0.019, "test_msbe": 15.605, "gap": 15.586}
+{"kind": "full", "seed": 2, "train_msbe": 0.01, "test_msbe": 15.622, "gap": 15.612}
+{"kind": "full", "seed": 3, "train_msbe": 0.057, "test_msbe": 16.539, "gap": 16.482}

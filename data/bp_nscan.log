@@ -1,0 +1,10 @@
+### BP vs qubit number: full ansatz, L=4, RANDOM params
+  n= 4: grad-var=1.22e-01  lambda_max=2.64e-01  d_eff= 13.2±1.2  (nominal d=32)
+  n= 6: grad-var=5.75e-02  lambda_max=1.53e-01  d_eff=  8.4±0.6  (nominal d=48)
+  n= 8: grad-var=8.92e-02  lambda_max=1.88e-01  d_eff=  4.5±0.4  (nominal d=64)
+  n=10: grad-var=3.00e-02  lambda_max=1.39e-01  d_eff=  3.2±0.4  (nominal d=80)
+  n=12: grad-var=1.74e-02  lambda_max=2.55e-01  d_eff=  3.1±0.2  (nominal d=96)
+
+  log(grad-var) slope in n = -0.227  (BP => negative, ~ -ln2=-0.693/qubit)
+JSON [{"n": 4, "gvar": 0.1222108004391239, "deff": 13.221731007849577, "deff_se": 1.1507733805522382, "lmax": 0.263791411196785, "d": 32}, {"n": 6, "gvar": 0.057508569777883246, "deff": 8.440898568741778, "deff_se": 0.5794003286659749, "lmax": 0.15287735718816134, "d": 48}, {"n": 8, "gvar": 0.08921620148439739, "deff": 4.459856067420684, "deff_se": 0.39093866144663353, "lmax": 0.18774196124943096, "d": 64}, {"n": 10, "gvar": 0.029996966809363017, "deff": 3.2295633822315106, "deff_se": 0.41684254696772194, "lmax": 0.1390952782296534, "d": 80}, {"n": 12, "gvar": 0.017441186171296492, "deff": 3.1411617386486443, "deff_se": 0.22229313651740407, "lmax": 0.2551875572320271, "d": 96}]
+BP_NSCAN_DONE

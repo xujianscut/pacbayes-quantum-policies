@@ -1,0 +1,13 @@
+=== rho(d_eff,gap) at each gamma (across 18 configs) ===
+  gamma=  10: rho(d_eff,gap)=+0.74
+  gamma=  25: rho(d_eff,gap)=+0.70
+  gamma=  50: rho(d_eff,gap)=+0.67
+  gamma= 100: rho(d_eff,gap)=+0.67
+  gamma= 200: rho(d_eff,gap)=+0.64
+=== ordering d_eff none<linear<full (L2,N16) ===
+  gamma=  10: none=2.5 linear=4.8 full=11.5  ordered=True
+  gamma=  25: none=3.4 linear=6.8 full=15.6  ordered=True
+  gamma=  50: none=4.1 linear=8.5 full=18.9  ordered=True
+  gamma= 100: none=4.9 linear=10.3 full=22.2  ordered=True
+  gamma= 200: none=5.8 linear=12.2 full=25.6  ordered=True
+GAMMA_DONE

@@ -1,0 +1,45 @@
+CFG {"k": "none", "depth": 2, "N": 16, "train": 0.688, "test": 0.587, "gap": 0.101, "dld50": 3.332, "dth2": 1.996, "mw": 0.0, "nparams": 16.0}
+CFG {"k": "none", "depth": 2, "N": 64, "train": 0.648, "test": 0.656, "gap": -0.008, "dld50": 2.59, "dth2": 1.867, "mw": 0.0, "nparams": 16.0}
+CFG {"k": "none", "depth": 2, "N": 128, "train": 0.656, "test": 0.672, "gap": -0.016, "dld50": 2.728, "dth2": 1.589, "mw": -0.0, "nparams": 16.0}
+CFG {"k": "none", "depth": 3, "N": 16, "train": 0.688, "test": 0.587, "gap": 0.101, "dld50": 3.994, "dth2": 2.421, "mw": 0.0, "nparams": 24.0}
+CFG {"k": "none", "depth": 3, "N": 64, "train": 0.648, "test": 0.656, "gap": -0.008, "dld50": 3.3, "dth2": 2.636, "mw": -0.0, "nparams": 24.0}
+CFG {"k": "none", "depth": 3, "N": 128, "train": 0.656, "test": 0.672, "gap": -0.016, "dld50": 3.423, "dth2": 2.587, "mw": 0.0, "nparams": 24.0}
+CFG {"k": "linear", "depth": 2, "N": 16, "train": 0.75, "test": 0.604, "gap": 0.146, "dld50": 9.336, "dth2": 7.914, "mw": 0.451, "nparams": 16.0}
+CFG {"k": "linear", "depth": 2, "N": 64, "train": 0.721, "test": 0.657, "gap": 0.064, "dld50": 8.017, "dth2": 4.461, "mw": 0.506, "nparams": 16.0}
+CFG {"k": "linear", "depth": 2, "N": 128, "train": 0.714, "test": 0.652, "gap": 0.062, "dld50": 7.721, "dth2": 5.762, "mw": 0.496, "nparams": 16.0}
+CFG {"k": "linear", "depth": 3, "N": 16, "train": 1.0, "test": 0.56, "gap": 0.44, "dld50": 29.499, "dth2": 15.798, "mw": 0.657, "nparams": 24.0}
+CFG {"k": "linear", "depth": 3, "N": 64, "train": 0.771, "test": 0.615, "gap": 0.156, "dld50": 24.206, "dth2": 10.948, "mw": 0.694, "nparams": 24.0}
+CFG {"k": "linear", "depth": 3, "N": 128, "train": 0.726, "test": 0.644, "gap": 0.082, "dld50": 20.009, "dth2": 12.818, "mw": 0.652, "nparams": 24.0}
+CFG {"k": "full", "depth": 2, "N": 16, "train": 0.922, "test": 0.541, "gap": 0.381, "dld50": 21.788, "dth2": 16.543, "mw": 0.562, "nparams": 16.0}
+CFG {"k": "full", "depth": 2, "N": 64, "train": 0.713, "test": 0.608, "gap": 0.104, "dld50": 12.699, "dth2": 15.682, "mw": 0.576, "nparams": 16.0}
+CFG {"k": "full", "depth": 2, "N": 128, "train": 0.691, "test": 0.639, "gap": 0.052, "dld50": 9.901, "dth2": 8.225, "mw": 0.479, "nparams": 16.0}
+CFG {"k": "full", "depth": 3, "N": 16, "train": 1.0, "test": 0.569, "gap": 0.431, "dld50": 36.522, "dth2": 21.74, "mw": 0.681, "nparams": 24.0}
+CFG {"k": "full", "depth": 3, "N": 64, "train": 0.895, "test": 0.69, "gap": 0.205, "dld50": 45.358, "dth2": 22.753, "mw": 0.807, "nparams": 24.0}
+CFG {"k": "full", "depth": 3, "N": 128, "train": 0.831, "test": 0.743, "gap": 0.089, "dld50": 41.317, "dth2": 31.844, "mw": 0.811, "nparams": 24.0}
+
+=== Spearman(complexity, gap) across configs ===
+  rho(nparams,gap)=+0.24
+  rho(dth2   ,gap)=+0.70
+  rho(mw     ,gap)=+0.71
+  rho(dld50  ,gap)=+0.76
+
+=== fixed depth (fixed nparams): does entanglement inflate Fisher_eff? ===
+  d2 none  : Fpr= 1.1 Deff= 3.3 gap=+0.101
+  d2 none  : Fpr= 1.0 Deff= 2.6 gap=-0.008
+  d2 none  : Fpr= 1.0 Deff= 2.7 gap=-0.016
+  d2 linear: Fpr= 2.2 Deff= 9.3 gap=+0.146
+  d2 linear: Fpr= 2.5 Deff= 8.0 gap=+0.064
+  d2 linear: Fpr= 2.3 Deff= 7.7 gap=+0.062
+  d2 full  : Fpr= 2.2 Deff=21.8 gap=+0.381
+  d2 full  : Fpr= 2.4 Deff=12.7 gap=+0.104
+  d2 full  : Fpr= 2.4 Deff= 9.9 gap=+0.052
+  d3 none  : Fpr= 1.1 Deff= 4.0 gap=+0.101
+  d3 none  : Fpr= 1.1 Deff= 3.3 gap=-0.008
+  d3 none  : Fpr= 1.1 Deff= 3.4 gap=-0.016
+  d3 linear: Fpr= 3.3 Deff=29.5 gap=+0.440
+  d3 linear: Fpr= 4.4 Deff=24.2 gap=+0.156
+  d3 linear: Fpr= 3.6 Deff=20.0 gap=+0.082
+  d3 full  : Fpr= 4.2 Deff=36.5 gap=+0.431
+  d3 full  : Fpr= 4.9 Deff=45.4 gap=+0.205
+  d3 full  : Fpr= 5.1 Deff=41.3 gap=+0.089
+PBFISH_DONE
